@@ -1,6 +1,6 @@
 # Simple Calculator with Premium Feature
 Created by Fathur Rahmaan, This project was originally developed as a part of assignment for Programming Basic course.
-This project is built using Python programming language and contains several data types, including:
+This project is built using Python language and contains several data types, including:
 1. *Set* – used to store valid "redeem codes," which can be input to unlock access to premium features.
 2. *Integer* – used in the basic calculator to represent whole numbers without decimal points.
 3. *Float* - used in premium calculators to represent decimal numbers.
