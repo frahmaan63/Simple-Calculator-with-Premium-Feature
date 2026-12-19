@@ -1,8 +1,9 @@
-# Simple Calculator with Premium Feature
+# Simple Calculator with Premium Feature (CLI)
 # FR's Python Project
 
 import math
-REDEEM_CODE = {"ARCHIMEDES63", "PHYTAGORAS92"}  # List of Valid Redeem Code
+REDEEM_CODE = {"ARC63"}  # List of Valid Reedem Code
+
 
 def basic_calculator():
     number1 = int(input("First Number : "))
@@ -53,25 +54,25 @@ def main():
     while True:
         print("\n=== CALCULATOR ===")
         print("1. Basic Calculator")
-        print("2. Premium Calculator")
-        print("3. Redeem Premium Code")
+        print("2. Redeem Premium Code")
+        print("3. Premium Calculator")
         print("0. Exit")
         menu = input("Select: ")
 
         if menu == "1":
             basic_calculator()
         elif menu == "2":
+            code = input("Redeem Code :").strip()
+            if code in REDEEM_CODE:
+                premium = True
+                print("Premium Active")
+            else:
+                print("Invalid Code")
+        elif menu == "3":
             if premium:
                 premium_calculator()
             else:
-                print("This Feature Is Exclusive Only for Premiums, Please Redeem Premium Code By Selecting Menu 3.")
-        elif menu == "3":
-            code = input("Premium Code : ").strip()
-            if code in REDEEM_CODE:
-                premium = True
-                print("Premium Feature Available")
-            else:
-                print("Invalid Code")
+                print("This Feature Is Available Only for Premiums, Please Reedem Code By Selecting Menu 2.")
         elif menu == "0":
             break
 
