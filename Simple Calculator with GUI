@@ -5,8 +5,8 @@ import math
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-REDEEM_CODE = {"ARC17","PHY1A","INT13"}
-ALTERNATIVE_CODE = {"arc17","phy1a","int13"}
+REDEEM_CODE = {"ARC63","PHY17","INT13"}
+ALTERNATIVE_CODE = {"arc63","phy17","int13"}
 
 def fibonacci_list(n: int) -> list[int]:
     seq = []
