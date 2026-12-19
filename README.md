@@ -17,4 +17,4 @@ you can use this code to redeem : "ARC63"
 4. For GUI Calculator's, you can use these valid code (choose you want to use) :
 - Main Code : "ARC63", "PHY17", "INT13"
 - Alternative Code : "arc63", "phy17", "int13"
-5. Press CTRL + C to stop the program when you are finished.
+5. Press CTRL + C to stop the program when you are finished. (For CLI Calculator's)
