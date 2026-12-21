@@ -1,5 +1,6 @@
 # Simple Calculator with Premium Feature
-Created by Fathur Rahmaan, The CLI Calculator project was originally developed as a part of assignment for Programming Basic course.
+Created by Fathur Rahmaan, this CLI calculator project was initially developed as an assignment for a Programming Fundamentals course, while the GUI calculator was created as a follow up and further development of the CLI calculator program.
+
 This project is built using Python language and contains several data types, including:
 1. *Set* – used to store valid "redeem codes," which can be input to unlock access to premium features.
 2. *Integer* – used in the basic calculator to represent whole numbers without decimal points.
